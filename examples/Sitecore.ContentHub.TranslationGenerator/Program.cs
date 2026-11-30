@@ -12,7 +12,8 @@ builder.Services
     .AddTransient<IConsoleHelper, ConsoleHelper>()
     .AddTransient<IExcelService, ExcelService>()
     .AddTransient<ITranslationService, TranslationService>()
-    //.AddTransient<ITranslationService, MockTranslationService>()
+
+    //.AddTransient<ITranslationService, MockTranslationService>();
     .AddOptions<TranslationSettings>().BindConfiguration(TranslationSettings.Key);
 
 builder.Configuration

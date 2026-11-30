@@ -7,3 +7,4 @@
 [Bb]in/
 [Oo]bj/
 .vs
+/examples/Sitecore.ContentHub.TranslationGenerator/appsettings.local.json
